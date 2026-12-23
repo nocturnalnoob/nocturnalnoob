@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Tracked robot autonomy stack</title><rect width="880" height="190" rx="12" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5F6B76"/></marker></defs>
+<text x="14" y="30" font-size="14" font-weight="700" fill="#1E252B">Tracked robot: autonomy stack</text>
+<text x="866" y="30" font-size="12" text-anchor="end" fill="#5F6B76">ROS 2 Humble · built sim-first in an Isaac Sim digital twin · Jetson Orin Nano</text>
+<rect x="15.0" y="50" width="146" height="100" rx="10" fill="#F3F6F9" stroke="#C9D3DC" stroke-width="1"/>
+<text x="88.0" y="84" font-size="14" font-weight="700" text-anchor="middle" fill="#1E252B">Sensors</text>
+<text x="88.0" y="110" font-size="11.5" text-anchor="middle" fill="#1E252B">2D LiDAR · RGB camera</text>
+<text x="88.0" y="128" font-size="11.5" text-anchor="middle" fill="#5F6B76">IMU · wheel encoders</text>
+<line x1="165.0" y1="100" x2="186.0" y2="100" stroke="#5F6B76" stroke-width="2" marker-end="url(#a)"/>
+<rect x="191.0" y="50" width="146" height="100" rx="10" fill="#F3F6F9" stroke="#C9D3DC" stroke-width="1"/>
+<text x="264.0" y="84" font-size="14" font-weight="700" text-anchor="middle" fill="#1E252B">State estimation</text>
+<text x="264.0" y="110" font-size="11.5" text-anchor="middle" fill="#1E252B">UKF (robot_localization)</text>
+<text x="264.0" y="128" font-size="11.5" text-anchor="middle" fill="#5F6B76">SLAM Toolbox</text>
+<line x1="341.0" y1="100" x2="362.0" y2="100" stroke="#5F6B76" stroke-width="2" marker-end="url(#a)"/>
+<rect x="367.0" y="50" width="146" height="100" rx="10" fill="#F3F6F9" stroke="#C9D3DC" stroke-width="1"/>
+<text x="440.0" y="84" font-size="14" font-weight="700" text-anchor="middle" fill="#1E252B">Planning</text>
+<text x="440.0" y="110" font-size="11.5" text-anchor="middle" fill="#1E252B">Nav2 + MPPI controller</text>
+<text x="440.0" y="128" font-size="11.5" text-anchor="middle" fill="#5F6B76">VLM picks vetted goals</text>
+<line x1="517.0" y1="100" x2="538.0" y2="100" stroke="#5F6B76" stroke-width="2" marker-end="url(#a)"/>
+<rect x="543.0" y="50" width="146" height="100" rx="10" fill="#F3F6F9" stroke="#1B4965" stroke-width="2"/>
+<text x="616.0" y="84" font-size="14" font-weight="700" text-anchor="middle" fill="#1B4965">Safety layer</text>
+<text x="616.0" y="110" font-size="11.5" text-anchor="middle" fill="#1E252B">watchdog · speed clamp</text>
+<text x="616.0" y="128" font-size="11.5" text-anchor="middle" fill="#5F6B76">clearance + drop-off gates</text>
+<line x1="693.0" y1="100" x2="714.0" y2="100" stroke="#5F6B76" stroke-width="2" marker-end="url(#a)"/>
+<rect x="719.0" y="50" width="146" height="100" rx="10" fill="#F3F6F9" stroke="#C9D3DC" stroke-width="1"/>
+<text x="792.0" y="84" font-size="14" font-weight="700" text-anchor="middle" fill="#1E252B">Motors</text>
+<text x="792.0" y="110" font-size="11.5" text-anchor="middle" fill="#1E252B">STM32 Nucleo</text>
+<text x="792.0" y="128" font-size="11.5" text-anchor="middle" fill="#5F6B76">skid-steer tracks</text>
+<text x="14" y="174" font-size="11.5" fill="#5F6B76">Only the safety layer writes motor commands; the VLM can only choose goals that Nav2 has already checked are reachable.</text>
+</svg>

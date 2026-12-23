@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Selected results</title><rect width="880" height="150" rx="12" fill="#0d1117"/>
+<rect x="12.0" y="12" width="205.0" height="126" rx="10" fill="#161B22" stroke="#30363D"/>
+<rect x="22.0" y="30" width="3" height="90" rx="1.5" fill="#7FB3D5"/>
+<text x="36.0" y="62" font-size="24" font-weight="700" fill="#E6EDF3">219 → 16 cm</text>
+<text x="36.0" y="96" font-size="13" fill="#E6EDF3">robot pose error after fusing</text>
+<text x="36.0" y="116" font-size="12" fill="#8B949E">odometry + IMU UKF, in simulation</text>
+<rect x="229.0" y="12" width="205.0" height="126" rx="10" fill="#161B22" stroke="#30363D"/>
+<rect x="239.0" y="30" width="3" height="90" rx="1.5" fill="#7FB3D5"/>
+<text x="253.0" y="62" font-size="24" font-weight="700" fill="#E6EDF3">1.96 → 1.09 m</text>
+<text x="253.0" y="96" font-size="13" fill="#E6EDF3">median 3D centre error</text>
+<text x="253.0" y="116" font-size="12" fill="#8B949E">Frustum PointNet head on KITTI</text>
+<rect x="446.0" y="12" width="205.0" height="126" rx="10" fill="#161B22" stroke="#30363D"/>
+<rect x="456.0" y="30" width="3" height="90" rx="1.5" fill="#7FB3D5"/>
+<text x="470.0" y="62" font-size="24" font-weight="700" fill="#E6EDF3">&lt; 100 ms</text>
+<text x="470.0" y="96" font-size="13" fill="#E6EDF3">on-device image matching</text>
+<text x="470.0" y="116" font-size="12" fill="#8B949E">LightGlue on Android phones</text>
+<rect x="663.0" y="12" width="205.0" height="126" rx="10" fill="#161B22" stroke="#30363D"/>
+<rect x="673.0" y="30" width="3" height="90" rx="1.5" fill="#7FB3D5"/>
+<text x="687.0" y="62" font-size="24" font-weight="700" fill="#E6EDF3">Best Paper</text>
+<text x="687.0" y="96" font-size="13" fill="#E6EDF3">IEEE ICCAMS 2025</text>
+<text x="687.0" y="116" font-size="12" fill="#8B949E">AI &amp; Robotics track, first author</text>
+</svg>
