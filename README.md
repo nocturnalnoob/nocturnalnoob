@@ -4,7 +4,7 @@
 
 <a href="https://github.com/nocturnalnoob"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1400&color=4A8BB5&center=true&vCenter=true&width=640&lines=AI+Engineer+(Computer+Vision)+%40+Infilect;Ex-Research+Intern+%40+National+Taiwan+University;Building+a+tracked+robot+with+ROS+2+%2B+Isaac+Sim;IEEE+ICCAMS+2025+Best+Paper+(AI+%26+Robotics)" alt="typing summary"/></a>
 
-<a href="https://www.linkedin.com/in/aryan-lh/"><img src="https://img.shields.io/badge/LinkedIn-aryan--lh-1B4965?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/aryan-r-b8a807258/"><img src="https://img.shields.io/badge/LinkedIn-Aryan%20Rajesh-1B4965?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://doi.org/10.1109/ICCAMS65118.2025.11234462"><img src="https://img.shields.io/badge/IEEE-Best%20Paper%202025-1B4965?style=flat-square&logo=ieee&logoColor=white" alt="IEEE paper"/></a>
 <img src="https://img.shields.io/badge/Based%20in-Bengaluru%2C%20India-1B4965?style=flat-square" alt="Bengaluru"/>
 
