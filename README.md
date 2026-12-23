@@ -75,6 +75,31 @@ UKF fusion of wheel odometry and IMU, SLAM Toolbox, Nav2 with MPPI, and a small 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**📱 Robot teleoperation & live-vision app** <sub>(Kotlin)</sub><br>
+A native Android app for driving the tracked robot over ROS 2 (rosbridge). It shows live video with on-phone detection boxes and track IDs, SLAM maps, live LiDAR with Nav2 goals, and voice commands that are only sent after safety checks.<br>
+`Kotlin` `Jetpack Compose` `Coroutines` `ROS 2`
+
+</td>
+<td width="50%" valign="top">
+
+**🛣️ [Road damage detection](https://github.com/nocturnalnoob/android_app)**<br>
+An Android camera app that sends photos to a [Flask server](https://github.com/nocturnalnoob/adb_app_flask_Server) running a YOLO12 model and shows the damage it detects, with boxes, labels and a results history.<br>
+`YOLO12` `Android` `Flask`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🧍 Pose-based crowd anomaly detection**<br>
+Unsupervised anomaly detection on skeletal pose instead of pixels: YOLO-Pose keypoint tracks feed a temporal autoencoder trained only on normal crowd motion. This makes it more robust to occlusion and appearance changes than pixel-based baselines.<br>
+`YOLO-Pose` `Temporal autoencoder` `Human motion`
+
+</td>
+</tr>
 </table>
 
 <picture>
