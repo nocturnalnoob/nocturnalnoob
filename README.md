@@ -40,6 +40,13 @@ I build perception systems that let machines understand 3D space: on **phones** 
   <br><sub><b>FrustumFusion3D on KITTI:</b> 3D tracking in camera + BEV · camera → LiDAR → 2D det → 3D boxes</sub>
 </p>
 
+<p align="center">
+  <img src="assets/rviz-lidar.gif" height="180" alt="Tracked robot in RViz with its 2D LiDAR scan, TF frames and odometry, in simulation"/>
+  &nbsp;
+  <img src="assets/ros2_3dcv-demo.gif" height="180" alt="ros2_3dcv course app: module list, rclpy exercise, auto-graded run with a 3D point-cloud visualization"/>
+  <br><sub><b>Left:</b> tracked robot in RViz, LiDAR scan + TF (simulation) · <b>Right:</b> ros2_3dcv, an auto-graded ROS 2 exercise</sub>
+</p>
+
 ### 🛠️ Featured work
 
 <table>
